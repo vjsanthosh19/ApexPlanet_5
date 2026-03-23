@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dream Trip Planner</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h1>🌍 Dream Trip Planner</h1>
+
+<button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+</header>
+
+<section class="hero">
+<h2>Plan Your Perfect Vacation ✈️</h2>
+<p>Select your dream destination and calculate your travel budget.</p>
+</section>
+
+<section class="destinations">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c" loading="lazy">
+<h3>Dubai</h3>
+<p>Luxury city famous for skyscrapers and desert safari.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" loading="lazy">
+<h3>Paris</h3>
+<p>The romantic city known for art, fashion and culture.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5" loading="lazy">
+<h3>Rome</h3>
+<p>Historic city famous for the Colosseum and ancient ruins.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf" loading="lazy">
+<h3>Tokyo</h3>
+<p>Futuristic city blending tradition and technology.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" loading="lazy">
+<h3>Goa</h3>
+<p>Beautiful beaches and vibrant nightlife.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" loading="lazy">
+<h3>Switzerland</h3>
+<p>Snowy mountains and breathtaking landscapes.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" loading="lazy">
+<h3>Bali</h3>
+<p>Tropical paradise with temples and beaches.</p>
+</div>
+
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad" loading="lazy">
+<h3>London</h3>
+<p>Historic city famous for Big Ben and royal culture.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4" loading="lazy">
+<h3>Singapore</h3>
+<p>Modern island city with stunning architecture.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470" loading="lazy">
+<h3>China</h3>
+<p>Home of the Great Wall and rich cultural history.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21" loading="lazy">
+<h3>Maldives</h3>
+<p>Crystal clear water and luxury island resorts.</p>
+</div>
+
+</section>
+
+<section class="planner">
+
+<h2>Trip Budget Calculator 💰</h2>
+
+<label>Destination</label>
+<select id="destination">
+<option value="5000">Dubai</option>
+<option value="4000">Paris</option>
+<option value="3500">Rome</option>
+<option value="4500">Tokyo</option>
+<option value="2000">Goa</option>
+<option value="6000">Switzerland</option>
+</select>
+
+<label>Days</label>
+<input type="number" id="days">
+
+<button onclick="calculateBudget()">Calculate Budget</button>
+
+<h3 id="result"></h3>
+
+</section>
+
+<section class="saveTrip">
+
+<h2>Save Your Trip ❤️</h2>
+
+<input type="text" id="tripName" placeholder="Enter destination name">
+
+<button onclick="saveTrip()">Save Trip</button>
+
+<ul id="tripList"></ul>
+
+</section>
+
+<footer>
+<p>© 2026 Dream Trip Planner</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
